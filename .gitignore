@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+*.spec
+*.log
+*.jsonl
+*.sqlite*
+.env
+.env.*
+*.bak*
+monitor-next.py
+patch-*.py
+.codex/
+sessions/
+
