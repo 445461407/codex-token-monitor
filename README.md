@@ -34,6 +34,14 @@ Codex Token 用量分析：独立 Windows 工具，无需安装 Codex 插件。
 - Dark dashboard, draggable floating window, native Windows notification-area icon, click-to-restore and right-click menu.
 - Read-only, incremental log monitoring; no API key, network requests, telemetry or startup registration.
 
+## Download / 下载
+
+**[Download Windows x64 portable ZIP (v0.1.0)](https://github.com/445461407/codex-token-monitor/releases/download/v0.1.0/CodexTokenMonitor-windows.zip)** · [Releases / SHA-256](https://github.com/445461407/codex-token-monitor/releases/latest)
+
+Extract the ZIP, keep the included LICENSE and run CodexTokenMonitor.exe. No Python installation is needed for the portable package. The executable is unsigned; verify the published checksum before running.
+
+Windows 64 位便携版：下载 ZIP 后解压，保留许可证并双击 EXE，无需安装 Python。该版本未进行代码签名，请核对发行页的 SHA-256 校验值。
+
 ## Quick start
 
 Requirements: Windows 10/11, Python 3.10+ with Tkinter, and local Codex session logs. Tested on Windows 11 with Python 3.13.
@@ -95,5 +103,6 @@ MIT-licensed. Copies or substantial portions must retain the copyright and licen
 原作者：GitHub [@445461407](https://github.com/445461407)。再分发时请遵循 MIT 许可证，保留版权声明与许可证；欢迎在衍生项目 README 注明本仓库出处。
 
 See [LICENSE](LICENSE).
+
 
 
