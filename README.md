@@ -7,6 +7,24 @@ Codex Token 用量分析：独立 Windows 工具，无需安装 Codex 插件。
 
 > Unofficial community tool. Not affiliated with or endorsed by OpenAI.
 
+## Screenshots / 界面展示
+
+**All screenshots use generated demonstration data; no actual user conversations or project information.**
+
+以下均为虚构演示数据，不包含真实用户会话、公司项目或本地信息。
+
+### Usage dashboard / 用量概览
+
+![Usage dashboard - synthetic demonstration data](dashboard.png)
+
+### Model & subagent breakdown / 模型与子代理分布
+
+![Model and subagent breakdown - synthetic demonstration data](distribution.png)
+
+### Floating window / 悬浮窗口
+
+![Floating window - synthetic demonstration data](floating.png)
+
 ## Features
 
 - Live token usage for the selected turn and conversation, including cached input, uncached input, cache writes, output and reasoning tokens.
@@ -77,4 +95,5 @@ MIT-licensed. Copies or substantial portions must retain the copyright and licen
 原作者：GitHub [@445461407](https://github.com/445461407)。再分发时请遵循 MIT 许可证，保留版权声明与许可证；欢迎在衍生项目 README 注明本仓库出处。
 
 See [LICENSE](LICENSE).
+
 
